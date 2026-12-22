@@ -1,196 +1,504 @@
 
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>WebStudio - Home</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA - Creative Digital Agency</title>
 
-        body {
-            background: #f5f7fa;
-        }
+<style>
 
-        header {
-            background: #14213d;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+/* GENERAL CSS */
 
-        .logo {
-            color: #fca311;
-            font-size: 28px;
-            font-weight: bold;
-        }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-        }
+body {
+    background: #f8f9fc;
+    color: #222;
+}
 
-        nav a:hover {
-            color: #fca311;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        .hero {
-            height: 550px;
-            background: linear-gradient(135deg, #14213d, #294c78);
-            color: white;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 20px;
-        }
+/* NAVBAR */
 
-        .hero h1 {
-            font-size: 50px;
-            margin-bottom: 20px;
-        }
+header {
+    background: #101828;
+    padding: 20px 8%;
+}
 
-        .hero span {
-            color: #fca311;
-        }
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        .hero p {
-            font-size: 18px;
-            line-height: 1.7;
-            max-width: 650px;
-        }
+.logo {
+    color: white;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
 
-        .btn {
-            background: #fca311;
-            color: #14213d;
-            padding: 14px 30px;
-            text-decoration: none;
-            margin-top: 25px;
-            border-radius: 5px;
-            font-weight: bold;
-        }
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
 
-        .services {
-            padding: 60px 8%;
-            text-align: center;
-        }
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
 
-        .services h2 {
-            font-size: 35px;
-            color: #14213d;
-            margin-bottom: 35px;
-        }
+.navbar a:hover {
+    color: #00c9a7;
+}
 
-        .container {
-            display: flex;
-            gap: 25px;
-        }
+/* PAGE SECTIONS */
 
-        .card {
-            background: white;
-            padding: 35px;
-            flex: 1;
-            border-radius: 10px;
-            box-shadow: 0 4px 15px #ddd;
-        }
+.page {
+    display: none;
+    min-height: 75vh;
+}
 
-        .card h3 {
-            margin: 15px 0;
-            color: #14213d;
-        }
+#home {
+    display: block;
+}
 
-        .card p {
-            color: #666;
-            line-height: 1.6;
-        }
+/* HOME PAGE */
 
-        footer {
-            background: #14213d;
-            color: white;
-            text-align: center;
-            padding: 22px;
-        }
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #101828, #263f68);
+    color: white;
+}
 
-        @media(max-width: 700px) {
-            header {
-                flex-direction: column;
-                gap: 20px;
-            }
+.tagline {
+    color: #00c9a7;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
 
-            nav a {
-                margin: 0 7px;
-            }
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
 
-            .hero h1 {
-                font-size: 34px;
-            }
+.hero h1 span {
+    color: #00c9a7;
+}
 
-            .container {
-                flex-direction: column;
-            }
-        }
-    </style>
+.hero p {
+    line-height: 1.8;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    background: #00c9a7;
+    color: #101828;
+    padding: 14px 28px;
+    margin-top: 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #00a98c;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 32px;
+}
+
+.subtitle {
+    color: #777;
+    margin-top: 15px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card h3 {
+    color: #00a98c;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* ABOUT PAGE */
+
+.about-hero,
+.contact-hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #101828, #263f68);
+    color: white;
+}
+
+.about-hero h1,
+.contact-hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.about-hero span,
+.contact-hero span {
+    color: #00c9a7;
+}
+
+.about-content {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.about-content p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* CONTACT PAGE */
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 70px 8%;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.contact-form {
+    background: white;
+    padding: 35px;
+    flex: 1;
+    min-width: 280px;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101828;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        gap: 18px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .about-hero h1,
+    .contact-hero h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+}
+
+</style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">WebStudio</div>
+<!-- NAVIGATION -->
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+<header>
+<nav class="navbar">
+
+    <h2 class="logo">NOVA.</h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
 </header>
 
-<section class="hero">
-    <h1>Welcome to <span>WebStudio</span></h1>
 
-    <p>
-        We create modern, creative and professional
-        digital experiences. We help businesses grow
-        with beautiful and responsive websites.
-    </p>
+<!-- PAGE 1: HOME -->
 
-    <a href="about.html" class="btn">Explore More</a>
-</section>
+<section id="home" class="page">
 
-<section class="services">
-    <h2>Our Services</h2>
+    <div class="hero">
 
-    <div class="container">
+        <p class="tagline">WELCOME TO NOVA</p>
 
-        <div class="card">
-            <h1>💻</h1>
-            <h3>Web Development</h3>
-            <p>We develop modern and responsive websites.</p>
-        </div>
+        <h1>Build Your <span>Digital Future</span></h1>
 
-        <div class="card">
-            <h1>🎨</h1>
-            <h3>Web Designing</h3>
-            <p>We create attractive and creative designs.</p>
-        </div>
+        <p>
+            We create beautiful digital experiences
+            that help businesses grow and succeed.
+        </p>
 
-        <div class="card">
-            <h1>📱</h1>
-            <h3>Digital Solutions</h3>
-            <p>We provide smart digital business solutions.</p>
+        <a href="#about" class="btn">Explore More</a>
+
+    </div>
+
+    <div class="services">
+
+        <h2>What We Offer</h2>
+
+        <p class="subtitle">
+            Creative solutions for your business
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Modern and attractive website designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Development</h3>
+                <p>Responsive and user-friendly websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>Branding</h3>
+                <p>Build a strong and unique brand identity.</p>
+            </div>
+
         </div>
 
     </div>
+
 </section>
 
+
+<!-- PAGE 2: ABOUT -->
+
+<section id="about" class="page">
+
+    <div class="about-hero">
+
+        <p class="tagline">WHO WE ARE</p>
+
+        <h1>About <span>Our Company</span></h1>
+
+        <p>
+            We turn creative ideas into powerful digital experiences.
+        </p>
+
+    </div>
+
+    <div class="about-content">
+
+        <h2>Our Story</h2>
+
+        <p>
+            NOVA is a creative digital company focused on
+            designing modern websites and providing innovative
+            digital solutions. Our goal is to help businesses
+            build a strong online presence.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Our Mission</h3>
+                <p>Deliver high-quality digital solutions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Our Vision</h3>
+                <p>Become a trusted name in digital innovation.</p>
+            </div>
+
+            <div class="card">
+                <h3>Our Values</h3>
+                <p>Creativity, honesty and excellence.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 3: CONTACT -->
+
+<section id="contact" class="page">
+
+    <div class="contact-hero">
+
+        <p class="tagline">GET IN TOUCH</p>
+
+        <h1>Let's <span>Talk Together</span></h1>
+
+        <p>
+            Have a project in mind? Contact us today.
+        </p>
+
+    </div>
+
+    <div class="contact-section">
+
+        <div class="contact-info">
+
+            <h2>Contact Information</h2>
+
+            <p><strong>Email:</strong> hello@nova.com</p>
+
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+
+            <p><strong>Address:</strong> Punjab, India</p>
+
+        </div>
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form>
+
+                <input type="text"
+                placeholder="Your Name" required>
+
+                <input type="email"
+                placeholder="Your Email" required>
+
+                <input type="text"
+                placeholder="Subject">
+
+                <textarea
+                placeholder="Your Message"
+                rows="5"></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
 <footer>
-    <p>© 2026 WebStudio. All Rights Reserved.</p>
+    <p>© 2026 NOVA. All Rights Reserved.</p>
 </footer>
+
+
+<!-- PAGE NAVIGATION SCRIPT -->
+
+<script>
+
+function showPage() {
+
+    let page = window.location.hash || "#home";
+
+    document.querySelectorAll(".page").forEach(section => {
+        section.style.display = "none";
+    });
+
+    let activePage = document.querySelector(page);
+
+    if (activePage && activePage.classList.contains("page")) {
+        activePage.style.display = "block";
+    } else {
+        document.querySelector("#home").style.display = "block";
+    }
+
+    window.scrollTo(0, 0);
+}
+
+window.addEventListener("hashchange", showPage);
+
+showPage();
+
+</script>
 
 </body>
 </html>
