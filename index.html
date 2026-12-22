@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebStudio - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        body {
+            background: #f5f7fa;
+        }
+
+        header {
+            background: #14213d;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #fca311;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #fca311;
+        }
+
+        .hero {
+            height: 550px;
+            background: linear-gradient(135deg, #14213d, #294c78);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #fca311;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 650px;
+        }
+
+        .btn {
+            background: #fca311;
+            color: #14213d;
+            padding: 14px 30px;
+            text-decoration: none;
+            margin-top: 25px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .services {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 35px;
+            color: #14213d;
+            margin-bottom: 35px;
+        }
+
+        .container {
+            display: flex;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            flex: 1;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #ddd;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            color: #14213d;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">WebStudio</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to <span>WebStudio</span></h1>
+
+    <p>
+        We create modern, creative and professional
+        digital experiences. We help businesses grow
+        with beautiful and responsive websites.
+    </p>
+
+    <a href="about.html" class="btn">Explore More</a>
+</section>
+
+<section class="services">
+    <h2>Our Services</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h1>💻</h1>
+            <h3>Web Development</h3>
+            <p>We develop modern and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h1>🎨</h1>
+            <h3>Web Designing</h3>
+            <p>We create attractive and creative designs.</p>
+        </div>
+
+        <div class="card">
+            <h1>📱</h1>
+            <h3>Digital Solutions</h3>
+            <p>We provide smart digital business solutions.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 WebStudio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
